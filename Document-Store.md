@@ -11,7 +11,7 @@ Website: www.arxprotech.com | Email: info@arxprotech.com
 ## Security Automation Readiness Template 
 We collaborated with SecureAck to provide a cheat sheet to uncover where you are in your security automation journey. The document serves as a guide with real-world workflow examples. 
 
-**Link to document:** [ArxPro Automation Readiness Template] 
+**Link to document:** [ArxPro Automation Readiness Template ](https://docs.google.com/spreadsheets/d/1FdEumomRV0xEynNr5iSMBqF7_3PC56n6qDM2kKNLKX4/edit?gid=1060507320#gid=1060507320)
 
 
 ***
